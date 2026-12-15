@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="276" height="42" viewBox="0 0 276 42" role="img" aria-label="All Public Repos">
+  <defs>
+    <style>
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace; }
+      .arrow { font-size: 12.5px; fill: #9ece6a; font-weight: 700; }
+      .cmd { font-size: 12px; fill: #7aa2f7; font-weight: 700; }
+      .lbl { font-size: 11.5px; fill: #a9b1d6; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="274" height="40" rx="8" fill="#1a1b26" stroke="#2f3549" stroke-width="1.25" />
+  <rect x="1" y="8" width="3.5" height="26" rx="1.75" fill="#7aa2f7" />
+  <text x="16" y="25" class="mono arrow">❯</text>
+  <text x="31" y="25" class="mono cmd">ls ~/repos</text>
+  <text x="262" y="25" text-anchor="end" class="mono lbl">All Public Repos ↗</text>
+</svg>
