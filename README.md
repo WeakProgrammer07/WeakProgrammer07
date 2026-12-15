@@ -1,4 +1,4 @@
-# [`$ ssh weakprogrammer07.github.io`](https://weakprogrammer07.github.io)
+[`$ ssh weakprogrammer07.github.io`](https://weakprogrammer07.github.io)
 
 <pre><b>liam@sfu ~ %</b> whoami
 Liam Wallace (WeakProgrammer07)
