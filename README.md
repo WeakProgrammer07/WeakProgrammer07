@@ -1,3 +1,5 @@
+# [`$ ssh weakprogrammer07.github.io`](https://weakprogrammer07.github.io)
+
 <pre><b>liam@sfu ~ %</b> whoami
 Liam Wallace (WeakProgrammer07)
 BSc Computing Science, Minor in Cognitive Science @ SFU (GPA 3.96/4.33)
@@ -51,6 +53,7 @@ lrwxr-xr-x  liam  <a href="https://github.com/grqphical/hyperlytics">hyperlytics
               CSIA Level 1 (Mar 2023)
 
 <b>liam@sfu ~ %</b> cat ~/.links
+shell       <a href="https://weakprogrammer07.github.io">weakprogrammer07.github.io</a> (interactive)
 email       <a href="mailto:law16@sfu.ca">law16@sfu.ca</a>
 resume      <a href="https://github.com/WeakProgrammer07/WeakProgrammer07/blob/main/resume.md">resume.md</a>
 repos       <a href="https://github.com/WeakProgrammer07?tab=repositories&amp;type=public">github.com/WeakProgrammer07</a>
