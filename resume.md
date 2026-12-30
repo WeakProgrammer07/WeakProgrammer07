@@ -4,15 +4,14 @@
 ## Education
 
 ### Simon Fraser University, Burnaby, BC
-*Sep 2025 - Present (Expected Apr 2029)*  
-Bachelor of Science in Computing Science, Minor in Cognitive Science
-- **GPA:** 3.96/4.33 | **Awards:** SFU Alumni Scholarship Recipient
-- **Relevant Coursework:** Data Structures, Probability and Computing, Intro to Computer Science I & II, Calculus II, Discrete Math I, Applied Linear Algebra, Exploring the Mind (Cognitive Science)
+*Bachelor of Science in Computing Science, Minor in Cognitive Science | Sep 2025 - Present (Expected Apr 2029)*
+- **GPA:** 3.74/4.33 | **Awards:** SFU Alumni Scholarship Recipient
+- **Relevant Coursework:** Data Structures, Probability and Computing, Intro to Computing Science I & II, Calculus II, Discrete Math I, Applied Linear Algebra, Exploring the Mind (Cognitive Science), Intro to Linguistics
 
 ## Technical Projects
 
 ### [Hyperlytics: Non-Euclidean Sports Data Visualization](https://github.com/grqphical/hyperlytics)
-*Python, FastAPI, SQLite, React, Three.js | Oct 2026*
+*Python, FastAPI, SQLite, React, Three.js | Fall 2026*
 - Built a web app with two teammates at StormHacks 2026 to compare NBA and NHL players across offence, defence, and physicality metrics.
 - Wrote a Python and SQLite pipeline to clean raw player stats, calculate league percentiles, and map data onto a 3D Poincaré Ball.
 - Created an interactive React, Three.js, and Tailwind CSS frontend backed by FastAPI for player clustering and head-to-head comparisons.
@@ -27,7 +26,7 @@ Bachelor of Science in Computing Science, Minor in Cognitive Science
 *JavaScript, Node.js, Express, TensorFlow.js | Spring 2025*
 - Built a full-stack misinformation classifier using a multi-threaded TF-IDF vectorization pipeline to clean and process large news datasets.
 - Trained a TensorFlow.js neural network to classify articles with 94.7% test accuracy, validated via precision, recall, and F1 score.
-- Built an Express backend with user authentication to serve real-time predictions on submitted articles.
+- Developed an Express backend with user authentication to serve real-time predictions on submitted articles.
 
 ## Experience
 
@@ -59,6 +58,6 @@ Bachelor of Science in Computing Science, Minor in Cognitive Science
 - Tutor undergraduate students in university calculus, guiding problem-solving and clarifying core concepts.
 
 ## Technical Skills & Certifications
-- **Languages & Databases:** Python, Java, SQL (SQLite), C, JavaScript, TypeScript, HTML, CSS
-- **Frameworks & Tools:** FastAPI, Node.js, Express, React, Three.js, TensorFlow.js, Tailwind CSS, Flask, Git, Linux
-- **Certifications:** Google AI Professional Certificate (May 2026), Red Cross Standard First Aid w/ CPR C & AED (May 2026), CSIA Level 1 (Mar 2023)
+- **Languages & Databases:** Python, Java, C, JavaScript, SQL (SQLite), HTML, CSS
+- **Frameworks & Tools:** FastAPI, Node.js, Express, React, Three.js, Tailwind CSS, TensorFlow.js, Git, Linux
+- **Certifications:** Google AI Professional Certificate (May 2026), Red Cross Standard First Aid with CPR C & AED (May 2026), CSIA Level 1 (Mar 2023)

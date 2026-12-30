@@ -2,7 +2,7 @@
 
 <pre><b>liam@sfu ~ %</b> whoami
 Liam Wallace (WeakProgrammer07)
-BSc Computing Science, Minor in Cognitive Science @ SFU (GPA 3.96/4.33)
+BSc Computing Science, Minor in Cognitive Science @ SFU (GPA 3.74/4.33)
 
 <b>liam@sfu ~ %</b> ls -l ~/repos
 drwxr-xr-x  liam  <a href="https://github.com/WeakProgrammer07/Unmute">Unmute/</a>             meeting voice proxy (python, flask)
@@ -13,10 +13,11 @@ lrwxr-xr-x  liam  <a href="https://github.com/grqphical/hyperlytics">hyperlytics
 <b>liam@sfu ~ %</b> cat ~/resume.txt
 <b>EDUCATION</b>
   Simon Fraser University, Burnaby, BC                     Sep 2025 - Apr 2029
-  BSc Computing Science, Minor in Cognitive Science              GPA 3.96/4.33
+  BSc Computing Science, Minor in Cognitive Science              GPA 3.74/4.33
   Awards: SFU Alumni Scholarship Recipient
-  Coursework: Data Structures, Probability &amp; Computing, CS I &amp; II,
-              Calculus II, Discrete Math I, Linear Algebra, Cognitive Science
+  Coursework: Data Structures, Probability &amp; Computing, Computing Sci I &amp; II,
+              Calculus II, Discrete Math I, Applied Linear Algebra,
+              Exploring the Mind (Cognitive Science), Intro to Linguistics
 
 <b>EXPERIENCE</b>
   Outlier AI (Remote) | Freelance AI Trainer                Mar 2026 - Present
@@ -29,7 +30,7 @@ lrwxr-xr-x  liam  <a href="https://github.com/grqphical/hyperlytics">hyperlytics
     - Summer Camp Instructor (Summer 2024): supervised camp activities
 
 <b>PROJECTS</b>
-  <a href="https://github.com/grqphical/hyperlytics">Hyperlytics</a> (StormHacks '26) [<a href="https://devpost.com/software/noneuclidian-sports-analysis-visualization">devpost</a>]                              Oct 2026
+  <a href="https://github.com/grqphical/hyperlytics">Hyperlytics</a> (StormHacks '26) [<a href="https://devpost.com/software/noneuclidian-sports-analysis-visualization">devpost</a>]                             Fall 2026
     - Python/SQLite/FastAPI pipeline + React/Three.js 3D Poincare Ball UI
     - Compares NBA &amp; NHL players across offence, defence, and physicality
 
@@ -39,18 +40,18 @@ lrwxr-xr-x  liam  <a href="https://github.com/grqphical/hyperlytics">hyperlytics
 
   <a href="https://github.com/WeakProgrammer07/capstone-project-WeakProgrammer07">Fake News Detector</a> (Node.js, Express, TensorFlow.js)             Spring 2025
     - Multi-threaded TF-IDF pipeline + TensorFlow.js NN (94.7% test accuracy)
-    - Express backend with user auth for real-time article predictions
+    - Developed Express backend w/ user auth for real-time article predictions
 
 <b>VOLUNTEERING</b>
   Simon Fraser University | Math Peer Tutor                 Sep 2026 - Present
     - Tutor undergraduate students in university calculus
 
 <b>SKILLS &amp; CERTIFICATIONS</b>
-  languages   python, java, c, sql (sqlite), javascript, typescript, html, css
-  frameworks  fastapi, node.js, express, react, three.js, tensorflow.js,
-              tailwind css, flask, git, linux
-  certs       Google AI Professional (May 2026), Standard First Aid / CPR-C,
-              CSIA Level 1 (Mar 2023)
+  languages   python, java, c, javascript, sql (sqlite), html, css
+  frameworks  fastapi, node.js, express, react, three.js, tailwind css,
+              tensorflow.js, git, linux
+  certs       Google AI Professional Certificate (May 2026), Red Cross
+              Standard First Aid w/ CPR C &amp; AED (May 2026), CSIA L1 (Mar 2023)
 
 <b>liam@sfu ~ %</b> cat ~/.links
 shell       <a href="https://weakprogrammer07.github.io">weakprogrammer07.github.io</a> (interactive)
